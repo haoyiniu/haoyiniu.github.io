@@ -84,7 +84,7 @@ My research focuses on artificial intelligence and scheduling optimization, with
 # 📖 Educations
 - *2020.01 – 2023.06*, Ph.D. in Electronic Information, College of Control Science and Engineering, Zhejiang University, Hangzhou, China.  
 - *2018.09 – 2020.01*, M.S. in Power Machinery and Engineering, College of Energy Engineering, Zhejiang University, Hangzhou, China.  
-- *2016.09 – 2017.01*, Visiting Exchange Student, Department of Electrical Engineering, National Ilan University, Yilan, China.
+- *2016.09 – 2017.01*, Visiting Exchange Student, Department of Electrical Engineering, National Ilan University, Taiwan, China.
 - *2014.09 – 2018.06*, B.Eng. in Measurement and Control Technology and Instrumentation, School of Automation and Engineering, University of Electronic Science and Technology of China, Chengdu, China.
 
 # 💬 Invited Talks
