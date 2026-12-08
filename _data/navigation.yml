@@ -6,6 +6,9 @@ main:
   - title: "News"
     url: "/#-news"
 
+  - title: "Research Grants"
+    url: "/#-research-grants"
+
   - title: "Publications"
     url: "/#-publications"
 
